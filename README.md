@@ -2,7 +2,7 @@
 
 A Claude Code skill that turns certificates into polished 1:1 clickable badges for a GitHub README: a featured row of four plus a "More certifications" dropdown.
 
-![Example badge](assets/template-hexagon.svg)
+<img src="assets/example-badge.png" alt="Example badge" width="300">
 
 ## What it does
 - Inventories certificate proofs and records issuer, course, date and verify URL.
@@ -37,7 +37,7 @@ export BADGIFY_RESVG=<tools_dir>/resvg
 ```
 python scripts/example_badge.py out
 ```
-renders the template hexagon badge (SVG plus PNGs at 1200, 110 and 55 px) with the safe-area report. The pre-rendered SVG is in `assets/template-hexagon.svg`.
+renders the template hexagon badge (SVG plus PNGs at 1200, 110 and 55 px) with the safe-area report. The pre-rendered SVG is in `assets/template-hexagon.svg` and the PNG in `assets/example-badge.png`.
 
 ## Layout
 - `SKILL.md`: the workflow Claude follows.
